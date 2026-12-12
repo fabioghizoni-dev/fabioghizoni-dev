@@ -15,6 +15,11 @@
 
 </div>
 
+<!-- Typing Animation SVG -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/fabioghizoni-dev/fabioghizoni-dev/typing.svg" alt="Typing Animation" style="max-width: 480px;">
+</p>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-@fábioghizoni-0a66c2?style=for-the-badge&logo=linkedin)](https://br.linkedin.com/in/fabioghizoni)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge)](https://portfolio-fabio-main.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-fabioghizoni--dev-181717?style=for-the-badge&logo=github)](https://github.com/fabioghizoni-dev)

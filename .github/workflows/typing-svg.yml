@@ -1,0 +1,55 @@
+name: Generate Typing SVG
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 * * * *'  # Run every hour
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+
+      - name: Generate Typing SVG
+        uses: tonalmathew/readme-typing@main
+        with:
+          INPUT_TEXT: |-
+            Full-Stack Developer
+            Python • TypeScript • Astro • React • Node.js
+            GitHub Accounts Organized
+            WhatsApp: +55 43 998280078
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        env:
+          COLOR: ff6b35
+          FONT: Fira Code
+          SIZE: 28
+          DURATION: 3000
+          PAUSE: 800
+          CENTER: 'true'
+          REPEAT: 'true'
+
+      - name: Commit typing.svg
+        run: |
+          git config user.name "fabioghizoni-dev"
+          git config user.email "fabioghizoni-dev@users.noreply.github.com"
+          git add typing.svg
+          git commit -m "📝 Update typing SVG animation"
+          git push
+
+      - name: Push typing.svg to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: typing-output
+          build_dir: .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
