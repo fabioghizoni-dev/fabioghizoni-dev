@@ -17,10 +17,10 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Generate Typing SVG
-        uses: tonalmathew/readme-typing@main
+        uses: tonalmathew/readme-typing@v4
         with:
           INPUT_TEXT: |
             Full-Stack Developer
