@@ -50,12 +50,12 @@
 <div align="center">
 
 | ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fabioghizoni-dev&title_color=ff6b35&text_color=c9c8fe&icon_color=ff6b35&bg_color=1a1a2e&border_color=ff6b35&show_icons=true&count_private=false&include_all_commits=true) |
-| :---: |
-| *Overall Stats* |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+|                                                                                                                _Overall Stats_                                                                                                                |
 
 | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fabioghizoni-dev&title_color=ff6b35&text_color=c9c8fe&icon_color=ff6b35&bg_color=1a1a2e&border_color=ff6b35&layout=compact&hide=html,css) |
-| :---: |
-| *Top Languages* |
+| :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+|                                                                                                      _Top Languages_                                                                                                      |
 
 </div>
 
@@ -63,8 +63,8 @@
 <div align="center">
 
 | ![Commit Graph](https://github.com/fabioghizoni-dev/fabioghizoni-dev.svg?commitgraph=true&theme=dark&width=480) |
-| :---: |
-| *Commit Activity (Last Year)* |
+| :-------------------------------------------------------------------------------------------------------------: |
+|                                          _Commit Activity (Last Year)_                                          |
 
 </div>
 
@@ -76,46 +76,46 @@
 
 ### From **fabioghizoni-dev** (13 repositories):
 
-| Project | Description |
-|---------|-------------|
-| **[fabio.dev](https://github.com/fabioghizoni-dev/fabio.dev)** | Portfolio site built with Astro, Tailwind CSS, TypeScript. Dark mode, i18n for 10 languages, server-side rendering. |
-| **[jvm-portfolio](https://github.com/fabioghizoni-dev/jvm-portfolio)** | Modern responsive portfolio for developers with React, animations, and clean UI. |
-| **[vinculo](https://github.com/fabioghizoni-dev/vinculo)** | Digital agency platform, modern websites, engaging content. |
-| **[ERPsystems](https://github.com/fabioghizoni-dev/ERPsystems)** | Learning-focused ERP system. |
-| **[ChallengeX](https://github.com/fabioghizoni-dev/ChallengeX)** | Pascal-based learning project. |
-| **[JVM-lauchpad-calculator](https://github.com/fabioghizoni-dev/JVM-lauchpad-calculator)** | JVM Lauchpad calculator repository. |
-| **[jvm-launchpad-front-ranking](https://github.com/fabioghizoni-dev/jvm-launchpad-front-ranking)** | Front ranking project for JVM Lauchpad. |
-| **[TokenJWT](https://github.com/fabioghizoni-dev/TokenJWT)** | JWT token creation with Delphi VCL. |
-| **[barbara-makeup](https://github.com/fabioghizoni-dev/barbara-makeup)** | Bárbara Vitória portfolio site (CSS). |
-| **[love-bot](https://github.com/fabioghizoni-dev/love-bot)** | JavaScript project. |
-| **[tiao-carreiro-backend](https://github.com/fabioghizoni-dev/tiao-carreiro-backend)** | Techpines technical challenge backend (PHP). |
-| **[tiao-carreiro-frontend](https://github.com/fabioghizoni-dev/tiao-carreiro-frontend)** | Techpines technical challenge frontend (JavaScript). |
+| Project                                                                                            | Description                                                                                                         |
+| -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| **[fabio.dev](https://github.com/fabioghizoni-dev/fabio.dev)**                                     | Portfolio site built with Astro, Tailwind CSS, TypeScript. Dark mode, i18n for 10 languages, server-side rendering. |
+| **[jvm-portfolio](https://github.com/fabioghizoni-dev/jvm-portfolio)**                             | Modern responsive portfolio for developers with React, animations, and clean UI.                                    |
+| **[vinculo](https://github.com/fabioghizoni-dev/vinculo)**                                         | Digital agency platform, modern websites, engaging content.                                                         |
+| **[ERPsystems](https://github.com/fabioghizoni-dev/ERPsystems)**                                   | Learning-focused ERP system.                                                                                        |
+| **[ChallengeX](https://github.com/fabioghizoni-dev/ChallengeX)**                                   | Pascal-based learning project.                                                                                      |
+| **[JVM-lauchpad-calculator](https://github.com/fabioghizoni-dev/JVM-lauchpad-calculator)**         | JVM Lauchpad calculator repository.                                                                                 |
+| **[jvm-launchpad-front-ranking](https://github.com/fabioghizoni-dev/jvm-launchpad-front-ranking)** | Front ranking project for JVM Lauchpad.                                                                             |
+| **[TokenJWT](https://github.com/fabioghizoni-dev/TokenJWT)**                                       | JWT token creation with Delphi VCL.                                                                                 |
+| **[barbara-makeup](https://github.com/fabioghizoni-dev/barbara-makeup)**                           | Bárbara Vitória portfolio site (CSS).                                                                               |
+| **[love-bot](https://github.com/fabioghizoni-dev/love-bot)**                                       | JavaScript project.                                                                                                 |
+| **[tiao-carreiro-backend](https://github.com/fabioghizoni-dev/tiao-carreiro-backend)**             | Techpines technical challenge backend (PHP).                                                                        |
+| **[tiao-carreiro-frontend](https://github.com/fabioghizoni-dev/tiao-carreiro-frontend)**           | Techpines technical challenge frontend (JavaScript).                                                                |
 
 ### From **DarttVader** (9 repositories):
 
-| Project | Description |
-|---------|-------------|
-| **[landingpage](https://github.com/DarttVader/landingpage)** | TypeScript landing page project. |
-| **[FlutterAndDart](https://github.com/DarttVader/FlutterAndDart)** | Flutter and Dart mobile development. |
+| Project                                                                        | Description                            |
+| ------------------------------------------------------------------------------ | -------------------------------------- |
+| **[landingpage](https://github.com/DarttVader/landingpage)**                   | TypeScript landing page project.       |
+| **[FlutterAndDart](https://github.com/DarttVader/FlutterAndDart)**             | Flutter and Dart mobile development.   |
 | **[GerenciadorDeTarefas](https://github.com/DarttVader/GerenciadorDeTarefas)** | Task manager application (JavaScript). |
-| **[Envelope](https://github.com/DarttVader/Envelope)** | CSS animation project. |
-| **[Avaliacao](https://github.com/DarttVader/Avaliacao)** | HTML evaluation project. |
-| **[Projetos](https://github.com/DarttVader/Projetos)** | Python projects collection. |
-| **[testepython](https://github.com/DarttVader/testepython)** | Python testing project. |
-| **[FlutterApplication](https://github.com/DarttVader/FlutterApplication)** | C++ Flutter application. |
-| **[SantanderDev](https://github.com/DarttVader/SantanderDev)** | Java Santander development project. |
+| **[Envelope](https://github.com/DarttVader/Envelope)**                         | CSS animation project.                 |
+| **[Avaliacao](https://github.com/DarttVader/Avaliacao)**                       | HTML evaluation project.               |
+| **[Projetos](https://github.com/DarttVader/Projetos)**                         | Python projects collection.            |
+| **[testepython](https://github.com/DarttVader/testepython)**                   | Python testing project.                |
+| **[FlutterApplication](https://github.com/DarttVader/FlutterApplication)**     | C++ Flutter application.               |
+| **[SantanderDev](https://github.com/DarttVader/SantanderDev)**                 | Java Santander development project.    |
 
 ### From **AnakinSkyWalker-Dev** (7 repositories):
 
-| Project | Description |
-|---------|-------------|
-| **[astro-sauce](https://github.com/AnakinSkyWalker-Dev/astro-sauce)** | CSS-in-JS runtime for Astro - write CSS inside JavaScript without SSR. |
-| **[vinculo](https://github.com/AnakinSkyWalker-Dev/vinculo)** | PWA for organizing APAE administrative processes and facilitating family communication. |
-| **[sample-analysis](https://github.com/AnakinSkyWalker-Dev/sample-analysis)** | Visual image analysis laboratory (Python + OpenCV). |
-| **[tcc-dalylla](https://github.com/AnakinSkyWalker-Dev/tcc-dalylla)** | Domestic cleaning agents influence on dengue detection (HTML). |
-| **[crud-jvm](https://github.com/AnakinSkyWalker-Dev/crud-jvm)** | Basic CRUD for gym area control (TypeScript). |
-| **[mf](https://github.com/AnakinSkyWalker-Dev/mf)** | Automotive aesthetics website (TypeScript). |
-| **[clogs.ts](https://github.com/AnakinSkyWalker-Dev/clogs.ts)** | TypeScript library for colored terminal logging. |
+| Project                                                                       | Description                                                                             |
+| ----------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| **[astro-sauce](https://github.com/AnakinSkyWalker-Dev/astro-sauce)**         | CSS-in-JS runtime for Astro - write CSS inside JavaScript without SSR.                  |
+| **[vinculo](https://github.com/AnakinSkyWalker-Dev/vinculo)**                 | PWA for organizing APAE administrative processes and facilitating family communication. |
+| **[sample-analysis](https://github.com/AnakinSkyWalker-Dev/sample-analysis)** | Visual image analysis laboratory (Python + OpenCV).                                     |
+| **[tcc-dalylla](https://github.com/AnakinSkyWalker-Dev/tcc-dalylla)**         | Domestic cleaning agents influence on dengue detection (HTML).                          |
+| **[crud-jvm](https://github.com/AnakinSkyWalker-Dev/crud-jvm)**               | Basic CRUD for gym area control (TypeScript).                                           |
+| **[mf](https://github.com/AnakinSkyWalker-Dev/mf)**                           | Automotive aesthetics website (TypeScript).                                             |
+| **[clogs.ts](https://github.com/AnakinSkyWalker-Dev/clogs.ts)**               | TypeScript library for colored terminal logging.                                        |
 
 ---
 
@@ -124,16 +124,16 @@
 <div align="center">
 
 | ![Most Active Languages](https://github-readme-stats.vercel.app/api/lanks/?username=fabioghizoni-dev&count_private=false&theme=radical) |
-| :---: |
-| *Language Distribution* |
+| :-------------------------------------------------------------------------------------------------------------------------------------: |
+|                                                         _Language Distribution_                                                         |
 
 </div>
 
 <div align="center">
 
 | ![GitHub Streak](https://github-readme-streak.vercel.app/user/fabioghizoni-dev) |
-| :---: |
-| *Current Streak* |
+| :-----------------------------------------------------------------------------: |
+|                                _Current Streak_                                 |
 
 </div>
 
@@ -165,16 +165,16 @@
     <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://portfolio-fabio-main.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
   </a>
   <a href="https://instagram.com/fabio_ghizoni" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-FABIO_GHIZONI-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
   <a href="https://wa.me/5543998280078" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-+55 43 998280078-25d366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+    <img src="https://img.shields.io/badge/WhatsApp-25d366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
   </a>
   <a href="https://github.com/fabioghizoni-dev?v=4" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
 
