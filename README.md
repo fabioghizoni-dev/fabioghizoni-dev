@@ -152,10 +152,6 @@
   </a>
 </div>
 
-<p align="center">
-  <sub>Snake animates through your GitHub contribution graph, eating commits as it goes. Generated hourly by GitHub Actions.</sub>
-</p>
-
 ---
 
 ## 📫 Connect with me
@@ -181,5 +177,5 @@
 ---
 
 <p align="center">
-  <sub>🎮 <a href="https://github.com/fabioghizoni-dev/fabioghizoni-dev/blob/main/snake-game.svg">Snake Game</a> | <a href="https://github.com/fabioghizoni-dev/fabioghizoni-dev/graphs/commits">Commit Graph</a> | <a href="https://wa.me/5543998280078">WhatsApp</a> | Built with ❤️ by Fábio Ghizoni</sub>
+  <sub>🎮 <a href="https://github.com/fabioghizoni-dev/fabioghizoni-dev/blob/main/snake-game.svg">Snake Game</a> | <a href="https://github.com/fabioghizoni-dev/fabioghizoni-dev/graphs/commits">Commit Graph</a> | by Fábio Ghizoni</sub>
 </p>
