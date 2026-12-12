@@ -1,53 +1,72 @@
 # 🧱 fabioghizoni-dev
 
-![Banner](https://github.com/fabioghizoni-dev/fabioghizoni-dev/blob/main/banner.svg?raw=true)
-
-## Full-Stack Developer | Python • TypeScript • Astro • React • Node.js
-
-### 👤 GitHub Accounts
-
-<div align="center">
-
-| ![fabioghizoni-dev](https://img.shields.io/badge/fabioghizoni-dev-13 repos-181717?style=for-the-badge&logo=github) | **[fabioghizoni-dev](https://github.com/fabioghizoni-dev)**<br>13 repositories • Main profile |
-| :---: | --- |
-| ![DarttVader](https://img.shields.io/badge/DarttVader-9 repos-181717?style=for-the-badge&logo=github) | **[DarttVader](https://github.com/DarttVader)**<br>9 repositories • Flutter & Dart projects |
-| ![AnakinSkyWalker-Dev](https://img.shields.io/badge/AnakinSkyWalker-Dev-7 repos-181717?style=for-the-badge&logo=github) | **[AnakinSkyWalker-Dev](https://github.com/AnakinSkyWalker-Dev)**<br>7 repositories • Astro & TypeScript |
-
+<!-- Metal Slug animations on the left -->
+<div style="display: flex; align-items: center; justify-content: center; gap: 20px; margin: 20px 0;">
+  <!-- Metal Slug marquee/intro GIF -->
+  <img src="https://raw.githubusercontent.com/fabioghizoni-dev/fabioghizoni-dev/marco-marco-rossi.gif" alt="Metal Slug Marquee" style="max-width: 250px; height: auto;">
+  <!-- Metal Slug character running GIF -->
+  <img src="https://raw.githubusercontent.com/fabioghizoni-dev/fabioghizoni-dev/metal-slug.gif" alt="Metal Slug Running" style="max-width: 250px; height: auto;">
 </div>
 
-<!-- Typing Animation SVG -->
-<p align="center">
-  <!-- GitHub may take a moment to render SVG animations -->
-  <img src="https://raw.githubusercontent.com/fabioghizoni-dev/fabioghizoni-dev/typing.svg" alt="Typing Animation" style="max-width: 480px; margin: 20px 0;">
-</p>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-@fábioghizoni-0a66c2?style=for-the-badge&logo=linkedin)](https://br.linkedin.com/in/fabioghizoni)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge)](https://portfolio-fabio-main.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-fabioghizoni--dev-181717?style=for-the-badge&logo=github)](https://github.com/fabioghizoni-dev)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-+55 43 998280078-25d366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5543998280078)
-
-<div align="center">
-
-| ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fabioghizoni-dev&title_color=ff6b35&text_color=c9c8fe&icon_color=ff6b35&bg_color=1a1a2e&border_color=ff6b35&show_icons=true&count_private=false&include_all_commits=true) |
-| :---: |
-| *Overall Stats* |
-
-| ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fabioghizoni-dev&title_color=ff6b35&text_color=c9c8fe&icon_color=ff6b35&bg_color=1a1a2e&border_color=ff6b35&layout=compact&hide=html,css) |
-| :---: |
-| *Top Languages* |
-
+<!-- Main content -->
+<div style="text-align: center; margin: 20px 0;">
+  <!-- Banner -->
+  <a href="https://github.com/fabioghizoni-dev/fabioghizoni-dev/blob/main/banner.svg" target="_blank">
+    <img src="https://raw.githubusercontent.com/fabioghizoni-dev/fabioghizoni-dev/banner.svg?raw=true" alt="Profile Banner" style="max-width: 500px; margin-bottom: 20px;">
+  </a>
+  
+  ## Full-Stack Developer | Python • TypeScript • Astro • React • Node.js
+    
+    ### 👤 GitHub Accounts
+    
+    <div align="center">
+    
+    | ![fabioghizoni-dev](https://img.shields.io/badge/fabioghizoni-dev-13 repos-181717?style=for-the-badge&logo=github) | **[fabioghizoni-dev](https://github.com/fabioghizoni-dev)**<br>13 repositories • Main profile |
+    | :---: | --- |
+    | ![DarttVader](https://img.shields.io/badge/DarttVader-9 repos-181717?style=for-the-badge&logo=github) | **[DarttVader](https://github.com/DarttVader)**<br>9 repositories • Flutter & Dart projects |
+    | ![AnakinSkyWalker-Dev](https://img.shields.io/badge/AnakinSkyWalker-Dev-7 repos-181717?style=for-the-badge&logo=github) | **[AnakinSkyWalker-Dev](https://github.com/AnakinSkyWalker-Dev)**<br>7 repositories • Astro & TypeScript |
+    
+    </div>
+    
+    <!-- Typing Animation -->
+    <p align="center">
+      <img src="https://raw.githubusercontent.com/fabioghizoni-dev/fabioghizoni-dev/typing.svg" alt="Typing Animation" style="max-width: 480px; margin: 20px 0;">
+    </p>
+    
+    [![LinkedIn](https://img.shields.io/badge/LinkedIn-@fábioghizoni-0a66c2?style=for-the-badge&logo=linkedin)](https://br.linkedin.com/in/fabioghizoni)
+    [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge)](https://portfolio-fabio-main.vercel.app)
+    [![GitHub](https://img.shields.io/badge/GitHub-fabioghizoni--dev-181717?style=for-the-badge&logo=github)](https://github.com/fabioghizoni-dev)
+    [![WhatsApp](https://img.shields.io/badge/WhatsApp-+55 43 998280078-25d366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5543998280078)
+  </div>
+  
+  <div align="center">
+  
+  <!-- GitHub Stats -->
+  <div align="center">
+  
+  | ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fabioghizoni-dev&title_color=ff6b35&text_color=c9c8fe&icon_color=ff6b35&bg_color=1a1a2e&border_color=ff6b35&show_icons=true&count_private=false&include_all_commits=true) |
+  | :---: |
+  | *Overall Stats* |
+  
+  | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fabioghizoni-dev&title_color=ff6b35&text_color=c9c8fe&icon_color=ff6b35&bg_color=1a1a2e&border_color=ff6b35&layout=compact&hide=html,css) |
+  | :---: |
+  | *Top Languages* |
+  
+  </div>
+  
+  <!-- Commit Graph -->
+  <div align="center">
+  
+  | ![Commit Graph](https://github.com/fabioghizoni-dev/fabioghizoni-dev.svg?commitgraph=true&theme=dark&width=480) |
+  | :---: |
+  | *Commit Activity (Last Year)* |
+  
+  </div>
+  
+  </div>
 </div>
 
-<div align="center">
-
-| ![Commit Graph](https://github.com/fabioghizoni-dev/fabioghizoni-dev.svg?commitgraph=true&theme=dark&width=480) |
-| :---: |
-| *Commit Activity (Last Year)* |
-
-</div>
-
----
-
+<!-- Featured Projects -->
 ## 🛠️ Featured Projects
 
 ### From **fabioghizoni-dev** (13 repositories):

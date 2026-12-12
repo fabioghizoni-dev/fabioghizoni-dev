@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" aria-labelledby="title desc">
+  <title id="title">Metal Slug Style Animation</title>
+  <desc id="desc">Metal Slug inspired animation for GitHub profile</desc>
+  
+  <!-- Background -->
+  <rect width="300" height="300" fill="#0a0a0f"/>
+  
+  <!-- Soldier character (Metal Slug style) -->
+  <g id="soldier">
+    <!-- Head -->
+    <circle cx="150" cy="80" r="25" fill="#c62828"/>
+    <!-- Eyes -->
+    <circle cx="140" cy="75" r="4" fill="#fff"/>
+    <circle cx="160" cy="75" r="4" fill="#fff"/>
+    <!-- Gun -->
+    <rect x="130" y="100" width="20" height="8" fill="#e91e63"/>
+    <rect x="145" y="95" width="8" height="5" fill="#f44336"/>
+    <!-- Backpack -->
+    <rect x="100" y="120" width="50" height="30" fill="#7b1fa2"/>
+    <rect x="100" y="120" height="30" rx="5" ry="5" fill="#9c27b0"/>
+    <!-- Gun barrel details -->
+    <line x1="135" y1="100" x2="135" y2="80" stroke="#e91e63" stroke-width="2"/>
+  </g>
+  
+  <!-- Ammo crates animated -->
+  <g id="crates" transform="translate(50, 0)">
+    <rect x="0" y="200" width="30" height="20" fill="#ff9800"/>
+    <rect x="40" y="180" width="30" height="20" fill="#ff9800"/>
+    <rect x="80" y="160" width="30" height="20" fill="#ff9800"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="150" y="30" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffeb3b" text-anchor="middle">METAL SLUG</text>
+  <text x="150" y="50" font-family="Arial, sans-serif" font-size="12" fill="#fff" text-anchor="middle">1996</text>
+  
+  <!-- Animation: soldier walks left -->
+  <animateTransform 
+    attributeName="transform" 
+    type="translate" 
+    dur="4s" 
+    repeatCount="indefinite" 
+    values="translate(0,0); translate(-50,0); translate(0,0)"
+    additive="sum"/>
+</svg>

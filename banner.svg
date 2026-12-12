@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" aria-labelledby="title desc">
+  <title id="title">Fábio Ghizoni - Full-Stack Developer</title>
+  <desc id="desc">Modern profile banner</desc>
+  
+  <!-- Gradient background -->
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color:#1a1a2e"/>
+      <stop offset="50%" stop-color:#16213e"/>
+      <stop offset="100%" stop-color:#0f3460"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#grad1)"/>
+  
+  <!-- Left color accent -->
+  <rect x="0" y="0" width="6" height="300" fill="#4facfe"/>
+  
+  <!-- Right color accent -->
+  <rect x="1194" y="0" width="6" height="300" fill="#00f2fe"/>
+  
+  <!-- Decorative lines -->
+  <g fill="none" stroke="#0f3460" stroke-width="1">
+    <line x1="100" y1="0" x2="100" y2="300"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="300" y1="0" x2="300" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="500" y1="0" x2="500" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="700" y1="0" x2="700" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="900" y1="0" x2="900" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+  
+  <!-- Name -->
+  <text x="100" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="36" font-weight="bold" fill="#fff" text-anchor="middle">
+    Fábio Ghizoni
+  </text>
+  
+  <!-- Role -->
+  <text x="100" y="110" font-family="system-ui, -apple-system, sans-serif" font-size="20" fill="#84ffff" text-anchor="middle">
+    Full-Stack Developer
+  </text>
+  
+  <!-- Tech stack -->
+  <text x="100" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#b0bec5" text-anchor="middle">
+    Python • TypeScript • Astro • React • Node.js
+  </text>
+  
+  <!-- GitHub Accounts -->
+  <g transform="translate(0, 190)">
+    <text x="0" y="20" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#fff" text-anchor="middle">
+      3 Contas GitHub
+    </text>
+    <text x="0" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#b0bec5" text-anchor="middle">
+      • 13 repos (fabioghizoni-dev)
+    </text>
+    <text x="0" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#b0bec5" text-anchor="middle">
+      • 9 repos (DarttVader)
+    </text>
+    <text x="0" y="80" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#b0bec5" text-anchor="middle">
+      • 7 repos (AnakinSkyWalker-Dev)
+    </text>
+  </g>
+  
+  <!-- WhatsApp badge area -->
+  <g transform="translate(0, 250)">
+    <circle cx="0" cy="0" r="8" fill="#25d366">
+      <animate attributeName="r" values="8;10;8" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="15" y="3" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#fff">WhatsApp</text>
+  </g>
+</svg>

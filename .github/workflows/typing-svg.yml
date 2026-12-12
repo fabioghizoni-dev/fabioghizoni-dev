@@ -22,14 +22,13 @@ jobs:
       - name: Generate Typing SVG
         uses: tonalmathew/readme-typing@main
         with:
-          INPUT_TEXT: |-
+          INPUT_TEXT: |
             Full-Stack Developer
             Python • TypeScript • Astro • React • Node.js
             GitHub Accounts Organized
             WhatsApp: +55 43 998280078
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        env:
           COLOR: ff6b35
           FONT: Fira Code
           SIZE: 28

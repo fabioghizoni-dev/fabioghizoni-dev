@@ -1,19 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="60" viewBox="0 0 480 60" aria-labelledby="title desc">
-  <title id="title">Typing Animation for GitHub Profile</title>
-  <desc id="desc">Animated typing text for GitHub profile README</desc>
-  
-  <!-- Background -->
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="60" viewBox="0 0 480 60" role="img" aria-label="Typing animation">
   <rect width="480" height="60" fill="#1e1e2f"/>
-  
-  <!-- Text lines that appear to type -->
-  <text x="10" y="40" fill="#ff6b35" font-family="system-ui, -apple-system, sans-serif" font-size="20" letter-spacing="3">
-    <tspan id="line1">Fábio Ghizoni</tspan>
-    <tspan x="10" y="60" dy="1.3em" fill="#88c0d0">Full-Stack Developer</tspan>
-    <tspan x="10" y="80" dy="1.3em" fill="#4fc3f7">Python • TypeScript • Astro • React • Node.js</tspan>
+  <text x="10" y="40" fill="#ff6b35" font-family="system-ui, -apple-serif, sans-serif" font-size="20" letter-spacing="3">
+    <tspan>Fábio Ghizoni</tspan>
+    <tspan x="10" y="60" dy="1.3em">Full-Stack Developer</tspan>
+    <tspan x="10" y="80" dy="1.3em">Python • TypeScript • Astro • React • Node.js</tspan>
   </text>
-  
-  <!-- Simple cursor animation using opacity -->
   <circle cx="10" cy="40" r="2" fill="#ff6b35">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </circle>
