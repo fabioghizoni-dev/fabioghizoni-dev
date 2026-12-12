@@ -29,8 +29,8 @@ jobs:
             WhatsApp: +55 43 998280078
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          COLOR: ff6b35
-          FONT: Fira Code
+          COLOR: bc14fe
+          FONT: Cascadia Code
           SIZE: 28
           DURATION: 3000
           PAUSE: 800
