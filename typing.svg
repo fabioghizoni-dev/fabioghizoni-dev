@@ -1,12 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="60" viewBox="0 0 480 60" role="img" aria-label="Typing animation">
+  <!-- Background -->
   <rect width="480" height="60" fill="#1e1e2f"/>
-  <text x="10" y="40" fill="#ff6b35" font-family="system-ui, -apple-serif, sans-serif" font-size="20" letter-spacing="3">
-    <tspan>Fábio Ghizoni</tspan>
-    <tspan x="10" y="60" dy="1.3em">Full-Stack Developer</tspan>
-    <tspan x="10" y="80" dy="1.3em">Python • TypeScript • Astro • React • Node.js</tspan>
+  
+  <!-- Typing text with reveal animation -->
+  <text x="10" y="45" fill="#ff6b35" font-family="system-ui, -apple-system, sans-serif" font-size="18" letter-spacing="2">
+    <tspan id="line1">Fábio Ghizoni</tspan>
+    <tspan x="10" y="60" dy="1.3em" fill="#88c0d0">Full-Stack Developer</tspan>
+    <tspan x="10" y="80" dy="1.3em" fill="#4fc3f7">Python • TypeScript • Astro • React • Node.js</tspan>
   </text>
-  <circle cx="10" cy="40" r="2" fill="#ff6b35">
-    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
-  </circle>
+  
+  <!-- Simple cursor using CSS-style keyframes via SMIL -->
+  <text x="10" y="40" fill="none">
+    <text x="10" y="40" fill="#ff6b35">|</text>
+  </text>
+  
+  <!-- Reveal animation: text appears from left to right -->
+  <animate attributeName="x1" 
+    begin="0s" 
+    dur="3s" 
+    fill="freeze" 
+    values="10; 100" 
+    keyTimes="0;1"/>
+  <animate attributeName="x2" 
+    begin="0s" 
+    dur="3s" 
+    fill="freeze" 
+    values="100; 470" 
+    keyTimes="0;1"/>
 </svg>
