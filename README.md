@@ -3,9 +3,9 @@
 <!-- Metal Slug animations on the left -->
 <div style="display: flex; align-items: center; justify-content: center; gap: 20px; margin: 20px 0;">
   <!-- Metal Slug marquee/intro GIF -->
-  <img src="https://media.tenor.com/Jr1bakBDI4wAAAAi/marco-marco-rossi.gif" alt="Metal Slug Marquee" style="max-width: 250px; height: auto;">
+  <img src="https://github.com/fabioghizoni-dev/fabioghizoni-dev/blob/main/marco-marco-rossi.gif" alt="Metal Slug Marquee" style="max-width: 80px; height: auto;">
   <!-- Metal Slug character running GIF -->
-  <img src="https://media1.tenor.com/m/x0nBnEiH99sAAAAC/power-metal-slug.gif" alt="Metal Slug Running" style="max-width: 250px; height: auto;">
+  <img src="https://github.com/fabioghizoni-dev/fabioghizoni-dev/blob/main/metal-slug.gif" alt="Metal Slug Running" style="max-width: 80px; height: auto;">
 </div>
 
 <!-- Main content -->
