@@ -17,7 +17,8 @@
 
 <!-- Typing Animation SVG -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/fabioghizoni-dev/fabioghizoni-dev/typing.svg" alt="Typing Animation" style="max-width: 480px;">
+  <!-- GitHub may take a moment to render SVG animations -->
+  <img src="https://raw.githubusercontent.com/fabioghizoni-dev/fabioghizoni-dev/typing.svg" alt="Typing Animation" style="max-width: 480px; margin: 20px 0;">
 </p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-@fábioghizoni-0a66c2?style=for-the-badge&logo=linkedin)](https://br.linkedin.com/in/fabioghizoni)

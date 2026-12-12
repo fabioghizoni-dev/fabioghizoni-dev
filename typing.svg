@@ -1,35 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="60" viewBox="0 0 480 60">
-  <defs>
-    <style type="text/css"><![CDATA[
-      .cursor { animation: blink-cursor 1s infinite; }
-      @keyframes blink-cursor { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
-      .text-reveal { animation: reveal-text 3s ease-out forwards; }
-      @keyframes reveal-text { 
-        0% { width: 0; }
-        100% { width: auto; }
-      }
-    ]]></style>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="60" viewBox="0 0 480 60" aria-labelledby="title desc">
+  <title id="title">Typing Animation for GitHub Profile</title>
+  <desc id="desc">Animated typing text for GitHub profile README</desc>
   
-  <!-- Background gradient -->
+  <!-- Background -->
   <rect width="480" height="60" fill="#1e1e2f"/>
   
-  <!-- Typing text -->
-  <text x="10" y="40" fill="#ff6b35" font-family="Fira Code, monospace" font-size="24" letter-spacing="2">
+  <!-- Text lines that appear to type -->
+  <text x="10" y="40" fill="#ff6b35" font-family="system-ui, -apple-system, sans-serif" font-size="20" letter-spacing="3">
     <tspan id="line1">Fábio Ghizoni</tspan>
-    <tspan x="10" y="60" dy="1.2em" fill="#88d6ff">Full-Stack Developer</tspan>
-    <tspan x="10" y="80" dy="1.2em" fill="#4facfe">Python • TypeScript • Astro • React • Node.js</tspan>
+    <tspan x="10" y="60" dy="1.3em" fill="#88c0d0">Full-Stack Developer</tspan>
+    <tspan x="10" y="80" dy="1.3em" fill="#4fc3f7">Python • TypeScript • Astro • React • Node.js</tspan>
   </text>
   
-  <!-- Cursor -->
-  <text x="10" y="40" fill="none" stroke="#ff6b35" stroke-width="1">
-    <text id="cursor" x="10" y="40" class="cursor"></text>
-  </text>
-  
-  <!-- Animation using SMIL -->
-  <animateMotion path="M 10,40 L 100,40" begin="0s" dur="3s" fill="freeze"/>
-  
-  <!-- Reveal animation for each line -->
-  <animate attributeName="x1" begin="0s" dur="3s" fill="freeze" values="10; 100" keyTimes="0;1"/>
+  <!-- Simple cursor animation using opacity -->
+  <circle cx="10" cy="40" r="2" fill="#ff6b35">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </circle>
 </svg>
