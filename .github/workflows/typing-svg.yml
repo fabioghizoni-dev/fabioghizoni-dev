@@ -20,7 +20,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Generate Typing SVG
-        uses: tonalmathew/readme-typing@v4
+        uses: tonalmathew/readme-typing@v3
         with:
           INPUT_TEXT: |
             Full-Stack Developer
