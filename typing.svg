@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="120" viewBox="0 0 600 120" role="img" aria-labelledby="typingTitle typingDesc">
-  <title id="typingTitle">Full-Stack Developer — Python, TypeScript, Astro, React, Node.js</title>
+  <title id="typingTitle">Full Stack Engineer | AI Engineer — Python, TypeScript, Astro, React, Node.js</title>
   <desc id="typingDesc">Animated typing card with the tech stack.</desc>
 
   <defs>
@@ -33,7 +33,7 @@
   <rect x="0" y="18" width="4" height="84" rx="2" fill="url(#accentBar)"/>
 
   <g font-family="'Cascadia Code','JetBrains Mono',ui-monospace,Menlo,monospace">
-    <text x="34" y="45" mask="url(#reveal1)" font-size="19" font-weight="700" fill="#bc14fe">Full-Stack Developer</text>
+    <text x="34" y="45" mask="url(#reveal1)" font-size="19" font-weight="700" fill="#bc14fe">Full Stack Engineer | AI Engineer</text>
     <text x="34" y="73" mask="url(#reveal2)" font-size="14" fill="#e6e1f0">Python • TypeScript • Astro • React • Node.js</text>
     <text x="34" y="99" mask="url(#reveal3)" font-size="13" fill="#8b80ab">3 GitHub accounts · 10 locales · SSR</text>
   </g>

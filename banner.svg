@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="bannerTitle bannerDesc">
-  <title id="bannerTitle">Fábio Ghizoni — Full-Stack Developer</title>
+  <title id="bannerTitle">Fábio Ghizoni — Full Stack Engineer | AI Engineer</title>
   <desc id="bannerDesc">Banner with name, role, tech stack and a terminal window.</desc>
 
   <defs>
@@ -53,7 +53,7 @@
 
   <text x="164" y="110" font-family="'Space Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="43" font-weight="700" letter-spacing="-0.5" fill="url(#nameFill)">Fábio Ghizoni</text>
 
-  <text x="166" y="146" font-family="'Cascadia Code','JetBrains Mono',ui-monospace,Menlo,monospace" font-size="13" font-weight="700" letter-spacing="3.6" fill="#bc14fe">FULL-STACK DEVELOPER</text>
+  <text x="166" y="146" font-family="'Cascadia Code','JetBrains Mono',ui-monospace,Menlo,monospace" font-size="13" font-weight="700" letter-spacing="3.6" fill="#bc14fe">FULL STACK ENGINEER | AI ENGINEER</text>
 
   <line x1="56" y1="178" x2="640" y2="178" stroke="#3d2566" stroke-width="1"/>
 

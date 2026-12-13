@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/fabioghizoni-dev/fabioghizoni-dev/blob/main/banner.svg" target="_blank" rel="noopener">
-    <img width="100%" src="https://raw.githubusercontent.com/fabioghizoni-dev/fabioghizoni-dev/main/banner.svg" alt="Fábio Ghizoni — Full-Stack Developer" />
+    <img width="100%" src="https://raw.githubusercontent.com/fabioghizoni-dev/fabioghizoni-dev/main/banner.svg" alt="Fábio Ghizoni — Full Stack Engineer | AI Engineer" />
   </a>
 </p>
 
@@ -24,28 +24,17 @@
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img width="467" src="https://github-readme-stats.vercel.app/api?username=fabioghizoni-dev&title_color=bc14fe&text_color=e6e1f0&icon_color=bc14fe&bg_color=160a2e&border_color=3d2566&show_icons=true&count_private=false&include_all_commits=true&rank_icon=github" alt="Overall GitHub stats" />
+  <img width="47%" src="https://github-readme-stats.vercel.app/api?username=fabioghizoni-dev&title_color=bc14fe&text_color=e6e1f0&icon_color=bc14fe&bg_color=160a2e&border_color=3d2566&show_icons=true&count_private=false&include_all_commits=true&rank_icon=github" alt="Overall GitHub stats" />
+  <img width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabioghizoni-dev&layout=compact&langs_count=8&card_width=460&title_color=bc14fe&text_color=e6e1f0&bg_color=160a2e&border_color=3d2566" alt="Most active languages" />
 </p>
-
-<p align="center"><sub><b>Overall Stats</b></sub></p>
-
-### 🧠 Most Active Languages
-
-<p align="center">
-  <img width="460" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabioghizoni-dev&layout=compact&langs_count=8&card_width=460&title_color=bc14fe&text_color=e6e1f0&bg_color=160a2e&border_color=3d2566" alt="Most active languages" />
-</p>
-
-### 🥧 Language Distribution
-
-<p align="center">
-  <img width="450" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabioghizoni-dev&layout=donut&langs_count=8&title_color=bc14fe&text_color=e6e1f0&bg_color=160a2e&border_color=3d2566&ring_color=bc14fe" alt="Language distribution" />
-</p>
-
-### 🔥 GitHub Streak · ⚡ Current Streak
 
 <p align="center">
   <img width="47%" src="https://streak-stats.demolab.com?user=fabioghizoni-dev&background=160A2E&border=3D2566&stroke=3D2566&ring=BC14FE&fire=BC14FE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=BC14FE&sideLabels=E6E1F0&dates=8B80AB" alt="GitHub streak" />
   <img width="47%" src="https://streak-stats.demolab.com?user=fabioghizoni-dev&hide_total_contributions=true&hide_longest_streak=true&background=160A2E&border=3D2566&stroke=3D2566&ring=BC14FE&fire=BC14FE&currStreakNum=FFFFFF&currStreakLabel=BC14FE&dates=8B80AB" alt="Current streak" />
+</p>
+
+<p align="center">
+  <img width="450" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabioghizoni-dev&layout=donut&langs_count=8&title_color=bc14fe&text_color=e6e1f0&bg_color=160a2e&border_color=3d2566&ring_color=bc14fe" alt="Language distribution" />
 </p>
 
 ---
