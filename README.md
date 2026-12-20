@@ -10,10 +10,10 @@
 
 <div align="center">
 
-| [![fabioghizoni-dev](https://img.shields.io/badge/fabioghizoni--dev-13%20repos-1a0f2e?style=for-the-badge&labelColor=bc14fe)](https://github.com/fabioghizoni-dev) | **[fabioghizoni-dev](https://github.com/fabioghizoni-dev)**<br>13 repositories • Main profile |
+| <a href="https://github.com/fabioghizoni-dev"><img width="100%" src="https://img.shields.io/badge/fabioghizoni--dev-13%20repos-1a0f2e?style=for-the-badge&labelColor=bc14fe" alt="fabioghizoni-dev" /></a> | <div align="center"><a href="https://github.com/fabioghizoni-dev"><b>fabioghizoni-dev</b></a><br>13 repositories • Main profile</div> |
 | :---: | :---: |
-| [![DarttVader](https://img.shields.io/badge/DarttVader-9%20repos-1a0f2e?style=for-the-badge&labelColor=7212fe)](https://github.com/DarttVader) | **[DarttVader](https://github.com/DarttVader)**<br>9 repositories • Flutter & Dart projects |
-| [![AnakinSkyWalker-Dev](https://img.shields.io/badge/AnakinSkyWalker--Dev-7%20repos-1a0f2e?style=for-the-badge&labelColor=2b7fff)](https://github.com/AnakinSkyWalker-Dev) | **[AnakinSkyWalker-Dev](https://github.com/AnakinSkyWalker-Dev)**<br>7 repositories • Astro & TypeScript |
+| <a href="https://github.com/DarttVader"><img width="100%" src="https://img.shields.io/badge/DarttVader-9%20repos-1a0f2e?style=for-the-badge&labelColor=7212fe" alt="DarttVader" /></a> | <div align="center"><a href="https://github.com/DarttVader"><b>DarttVader</b></a><br>9 repositories • Flutter & Dart projects</div> |
+| <a href="https://github.com/AnakinSkyWalker-Dev"><img width="100%" src="https://img.shields.io/badge/AnakinSkyWalker--Dev-7%20repos-1a0f2e?style=for-the-badge&labelColor=2b7fff" alt="AnakinSkyWalker-Dev" /></a> | <div align="center"><a href="https://github.com/AnakinSkyWalker-Dev"><b>AnakinSkyWalker-Dev</b></a><br>7 repositories • Astro & TypeScript</div> |
 
 </div>
 
@@ -22,24 +22,24 @@
 <h2 align="center">GitHub Stats</h2>
 
 <p align="center">
-  <img width="47%" src="https://github-readme-stats.vercel.app/api?username=fabioghizoni-dev&title_color=bc14fe&text_color=e6e1f0&icon_color=bc14fe&bg_color=160a2e&border_color=3d2566&show_icons=true&count_private=false&include_all_commits=true&rank_icon=github" alt="Overall GitHub stats" />
-  <img width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabioghizoni-dev&layout=compact&langs_count=8&card_width=460&title_color=bc14fe&text_color=e6e1f0&bg_color=160a2e&border_color=3d2566" alt="Most active languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=fabioghizoni-dev&title_color=bc14fe&text_color=e6e1f0&icon_color=bc14fe&bg_color=160a2e&border_color=3d2566&show_icons=true&count_private=false&include_all_commits=true&rank_icon=github" alt="Overall GitHub stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabioghizoni-dev&layout=compact&langs_count=8&card_width=460&title_color=bc14fe&text_color=e6e1f0&bg_color=160a2e&border_color=3d2566" alt="Most active languages" />
 </p>
 
 <p align="center">
-  <img width="47%" src="https://streak-stats.demolab.com?user=fabioghizoni-dev&background=160A2E&border=3D2566&stroke=3D2566&ring=BC14FE&fire=BC14FE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=BC14FE&sideLabels=E6E1F0&dates=8B80AB" alt="GitHub streak" />
-  <img width="47%" src="https://streak-stats.demolab.com?user=fabioghizoni-dev&hide_total_contributions=true&hide_longest_streak=true&background=160A2E&border=3D2566&stroke=3D2566&ring=BC14FE&fire=BC14FE&currStreakNum=FFFFFF&currStreakLabel=BC14FE&dates=8B80AB" alt="Current streak" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=fabioghizoni-dev&background=160A2E&border=3D2566&stroke=3D2566&ring=BC14FE&fire=BC14FE&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=BC14FE&sideLabels=E6E1F0&dates=8B80AB" alt="GitHub streak" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=fabioghizoni-dev&hide_total_contributions=true&hide_longest_streak=true&background=160A2E&border=3D2566&stroke=3D2566&ring=BC14FE&fire=BC14FE&currStreakNum=FFFFFF&currStreakLabel=BC14FE&dates=8B80AB" alt="Current streak" />
 </p>
 
 <p align="center">
-  <img width="450" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabioghizoni-dev&layout=donut&langs_count=8&title_color=bc14fe&text_color=e6e1f0&bg_color=160a2e&border_color=3d2566&ring_color=bc14fe" alt="Language distribution" />
+  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabioghizoni-dev&layout=donut&langs_count=8&title_color=bc14fe&text_color=e6e1f0&bg_color=160a2e&border_color=3d2566&ring_color=bc14fe" alt="Language distribution" />
 </p>
 
 ---
 
 <h2 align="center">Featured Projects</h2>
 
-<h3 align="center">From <b>fabioghizoni-dev</b> (13 repositories)</h3>
+<h3 align="left">From <b>fabioghizoni-dev</b> (13 repositories)</h3>
 
 <div align="center">
 
@@ -60,7 +60,7 @@
 
 </div>
 
-<h3 align="center">From <b>DarttVader</b> (9 repositories)</h3>
+<h3 align="left">From <b>DarttVader</b> (9 repositories)</h3>
 
 <div align="center">
 
@@ -78,7 +78,7 @@
 
 </div>
 
-<h3 align="center">From <b>AnakinSkyWalker-Dev</b> (7 repositories)</h3>
+<h3 align="left">From <b>AnakinSkyWalker-Dev</b> (7 repositories)</h3>
 
 <div align="center">
 
