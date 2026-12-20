@@ -6,6 +6,16 @@
   <a href="https://github.com/fabioghizoni-dev/fabioghizoni-dev/blob/main/metal-slug-2x.gif" target="_blank" rel="noopener"><img width="100%" src="https://raw.githubusercontent.com/fabioghizoni-dev/fabioghizoni-dev/main/metal-slug-2x.gif" alt="Metal Slug running" /></a>
 </p>
 
+<h2 align="center">Tech Stack</h2>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,ts,js,html,css,react,astro,nextjs,nodejs,tailwind,dart,flutter,php,java,cpp,git,github,vscode,figma,postgres,mysql,vercel&perline=11" alt="Tech Stack" />
+  </a>
+</p>
+
+---
+
 <h2 align="center">GitHub Accounts</h2>
 
 <div align="center">
