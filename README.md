@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/fabioghizoni-dev/fabioghizoni-dev/blob/main/banner.svg" target="_blank" rel="noopener"><img width="100%" src="https://raw.githubusercontent.com/fabioghizoni-dev/fabioghizoni-dev/main/banner.svg" alt="Fábio Ghizoni — Full Stack Engineer | AI Engineer" /></a>
+  <img width="100%" src="https://raw.githubusercontent.com/fabioghizoni-dev/fabioghizoni-dev/main/banner.png" alt="Fábio Ghizoni — Full Stack Engineer | AI Engineer" />
 </p>
 
 <p align="center">
@@ -20,10 +20,10 @@
 
 <div align="center">
 
-| <a href="https://github.com/fabioghizoni-dev"><img width="100%" src="https://img.shields.io/badge/fabioghizoni--dev-13%20repos-1a0f2e?style=for-the-badge&labelColor=bc14fe" alt="fabioghizoni-dev" /></a> | <div align="center"><a href="https://github.com/fabioghizoni-dev"><b>fabioghizoni-dev</b></a><br>13 repositories • Main profile</div> |
+| <a href="https://github.com/fabioghizoni-dev"><img height="40" width="100%" src="https://img.shields.io/badge/fabioghizoni--dev-13%20repos-1a0f2e?style=for-the-badge&labelColor=bc14fe" alt="fabioghizoni-dev" /></a> | <div align="center"><a href="https://github.com/fabioghizoni-dev"><b>fabioghizoni-dev</b></a><br>13 repositories • Main profile</div> |
 | :---: | :---: |
-| <a href="https://github.com/DarttVader"><img width="100%" src="https://img.shields.io/badge/DarttVader-9%20repos-1a0f2e?style=for-the-badge&labelColor=7212fe" alt="DarttVader" /></a> | <div align="center"><a href="https://github.com/DarttVader"><b>DarttVader</b></a><br>9 repositories • Flutter & Dart projects</div> |
-| <a href="https://github.com/AnakinSkyWalker-Dev"><img width="100%" src="https://img.shields.io/badge/AnakinSkyWalker--Dev-7%20repos-1a0f2e?style=for-the-badge&labelColor=2b7fff" alt="AnakinSkyWalker-Dev" /></a> | <div align="center"><a href="https://github.com/AnakinSkyWalker-Dev"><b>AnakinSkyWalker-Dev</b></a><br>7 repositories • Astro & TypeScript</div> |
+| <a href="https://github.com/DarttVader"><img height="40" width="100%" src="https://img.shields.io/badge/DarttVader-9%20repos-1a0f2e?style=for-the-badge&labelColor=7212fe" alt="DarttVader" /></a> | <div align="center"><a href="https://github.com/DarttVader"><b>DarttVader</b></a><br>9 repositories • Flutter & Dart projects</div> |
+| <a href="https://github.com/AnakinSkyWalker-Dev"><img height="40" width="100%" src="https://img.shields.io/badge/AnakinSkyWalker--Dev-7%20repos-1a0f2e?style=for-the-badge&labelColor=2b7fff" alt="AnakinSkyWalker-Dev" /></a> | <div align="center"><a href="https://github.com/AnakinSkyWalker-Dev"><b>AnakinSkyWalker-Dev</b></a><br>7 repositories • Astro & TypeScript</div> |
 
 </div>
 
@@ -42,7 +42,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabioghizoni-dev&layout=donut&langs_count=8&title_color=bc14fe&text_color=e6e1f0&bg_color=160a2e&border_color=3d2566&ring_color=bc14fe" alt="Language distribution" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabioghizoni-dev&layout=donut&langs_count=8&title_color=bc14fe&text_color=e6e1f0&bg_color=160a2e&border_color=3d2566&ring_color=bc14fe" alt="Language distribution" />
 </p>
 
 ---
